@@ -1,5 +1,3 @@
-<p align="center"><img src="images/icon.png" width="160" alt="Gokko!"></p>
-
 # Gokko!
 
 顔・声・手・お絵かき・積み木で音楽を「ごっこ遊び」する、macOS の楽器アプリです。
@@ -20,15 +18,6 @@
 4. もう一度 Gokko! を開いて「開く」を押す。2 回目からは普通に開けます
 
 App Store 以外から配っている個人制作のアプリなので、初回だけこの手順が要ります。
-
-## 画面
-
-| | |
-|---|---|
-| ![HAYAKUCHI](images/hayakuchi.png) | ![OEKAKI](images/oekaki.png) |
-| HAYAKUCHI — 声がドラムになる | OEKAKI — 描いた線がメロディになる |
-| ![TSUMIKI](images/tsumiki.png) | ![MAMAGOTO](images/mamagoto.png) |
-| TSUMIKI — 積み木で和音を鳴らす | MAMAGOTO — 鍋で音を混ぜる |
 
 ## 5 つのモード
 
