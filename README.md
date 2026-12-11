@@ -58,21 +58,46 @@ App Store 以外から配っている個人制作のアプリなので、初回�
 - プリセットの ‹ › で、音色と「顔のどこで何が変わるか」がまとめて切り替わる
 
 **HAYAKUCHI — 声がドラムになる（⌘2）**
+
+<img alt="HAYAKUCHI を再生中" src="https://github.com/user-attachments/assets/9dd3ba5e-ae98-455f-a341-738159ab85ff" width="640">
+
+<sub>PLAY を押すと針が盤の上を回り、置いた点がドラムの音として鳴る</sub>
+
 - PLAY で最初から入っているリズムが鳴る。丸い盤をクリックすると点を置いたり消したりできる
 - STUDIO で早口言葉を録音すると、一音ずつ切り分けた自分の声がドラムの音になる
+
+<img alt="HAYAKUCHI の STUDIO" src="https://github.com/user-attachments/assets/a25c6020-7df0-4fd1-a584-0393a97f4bc7" width="640">
+
+<sub>STUDIO：早口言葉（WORD-01・02）を録音して、声をドラムの音に切り分ける</sub>
+
 - キーボードの 1〜8 か、カメラの前で左手を振り下ろすと、その場で叩ける
 
 **OEKAKI — 描いた線がメロディになる（⌘3）**
+
+<img alt="OEKAKI で線をなぞって演奏中" src="https://github.com/user-attachments/assets/2c5b4daa-983b-4d31-a60c-eecc9dca8eb2" width="640">
+
+<sub>描いた線を赤い印がなぞって音にする。上ほど高い音</sub>
+
 - マウスで線を描いて PLAY（スペースキー）。上ほど高い音、速く描いた所ほど強い音
 - カメラの前で右手の親指と人差し指をつまむと、空中で描ける
 - Module から仕掛けを選んで線の上に置くと、そこで音色や響きが変わる
 
 **TSUMIKI — 積み木で和音を鳴らす（⌘4）**
+
+<img alt="TSUMIKI で積み木の犬を演奏中" src="https://github.com/user-attachments/assets/e2b0eed8-6a70-4b94-b786-3b03bd410de4" width="640">
+
+<sub>プリセット DOG を LOAD して PLAY。積み木の形と色で和音が変わる</sub>
+
 - 盤をクリックして積み木を積み、PLAY。形で音色、色で和音の種類、高さで音の高さが決まる
 - 積み木を長押しすると崩れて和音が鳴る。CRASH で全部崩れる
 - MIRROR を押すと、カメラに映った自分が積み木の胸像になって鳴る
 
 **MAMAGOTO — 鍋で音を混ぜる（⌘5）**
+
+<img alt="MAMAGOTO で鍋をかき混ぜているところ" src="https://github.com/user-attachments/assets/71bdc105-bc57-4522-99bd-15ef9e64aefa" width="640">
+
+<sub>鍋をドラッグでかき混ぜると音がうねる。右の瓶をクリックしてスパイスを一振り</sub>
+
 - ほかの楽器を鳴らしたまま開き、左の色の丸（材料）を鍋へドラッグする
 - 鍋をかき混ぜると音がうねり、フタを閉じるとこもり、火を強くすると歪む
 - 右のスパイスの瓶をクリックすると一振り。瓶ごとに音の変わり方が違う。Recipe で状態を保存できる
