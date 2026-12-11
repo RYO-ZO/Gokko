@@ -19,6 +19,15 @@
 
 App Store 以外から配っている個人制作のアプリなので、初回だけこの手順が要ります。
 
+## 画面
+
+| | |
+|---|---|
+| <img alt="HAYAKUCHI" src="https://github.com/user-attachments/assets/ba56196c-15c7-4733-9d66-5036d50de367"> | <img alt="OEKAKI" src="https://github.com/user-attachments/assets/4f606113-1e78-4ea6-bfd4-a7b6abc3cea2"> |
+| HAYAKUCHI — 声がドラムになる | OEKAKI — 描いた線がメロディになる |
+| <img alt="TSUMIKI" src="https://github.com/user-attachments/assets/e2572158-3967-4ada-889e-cd6a609ba579"> | <img alt="MAMAGOTO" src="https://github.com/user-attachments/assets/e9309b0f-48f2-4908-8fc8-522825108962"> |
+| TSUMIKI — 積み木で和音を鳴らす | MAMAGOTO — 鍋で音を混ぜる |
+
 ## 5 つのモード
 
 | タブ | 型番 | どんな楽器か | 主な入力 |
